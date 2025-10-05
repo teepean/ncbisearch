@@ -1,0 +1,14 @@
+# Search terms for ENA search (one per line)
+# Lines starting with # are comments and will be ignored
+
+ancient
+medieval
+adna
+neolithic
+paleolithic
+roman
+avar
+grave
+graves
+graveyard
+early modern
